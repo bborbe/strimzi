@@ -2,6 +2,10 @@
 
 All notable changes to this project will be documented in this file.
 
+## Unreleased
+
+- chore: update github.com/bborbe/errors to v1.7.5
+
 ## v1.9.4
 
 - chore: update github.com/bborbe/collection to v1.21.12, github.com/bborbe/errors to v1.7.3, github.com/bborbe/k8s to v1.17.3, github.com/onsi/ginkgo/v2 to v2.36.0, github.com/onsi/gomega to v1.45.0
